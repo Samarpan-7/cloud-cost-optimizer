@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.env
+venv/
+.venv/
+.envrc
+.costopt.db
+cloudwise.db*
+*.db
+*.db-shm
+*.db-wal
+
+# Node/Builds
+node_modules/
+dist/
+build/
+.next/
+coverage/
+.mypy_cache/
+.pytest_cache/
+.cache/
+.vite/
+.turbo/
+.parcel-cache/
+ruff_cache/
+tmp/
+temp/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Reports (generated output)
+*.pdf
+*.csv
+static/reports/
+
+# Logs
+*.log
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Security
+*.pem
+*.key
+
+# IDEs
+.idea/
+
+# Logs directory
+logs/
+
+# Local Dev Scratch & Tests
+backend/scratch/
+frontend/test-results/
